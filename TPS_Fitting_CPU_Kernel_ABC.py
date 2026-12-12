@@ -51,7 +51,7 @@ from typing import Optional
 
 import numpy as np
 import pandas as pd
-from scipy.special import i0e
+from scipy.special import i0
 
 
 LOGGER = logging.getLogger("tps_cpu")
@@ -214,7 +214,7 @@ class TPSCPUKernel:
         k_idx = ring[None, :]
 
         lk = l_idx * k_idx
-        lmk2 = (l_idx - k_idx) ** 2
+        lmk2 = l_idx ** 2+ k_idx** 2
 
         inv_4m2 = self.dtype(
             1.0 / (4.0 * opts.m * opts.m)
@@ -249,9 +249,7 @@ class TPSCPUKernel:
         )
 
         s1 = np.sum(
-            lk[None, :, :]
-            * exp_core
-            * i0e(bessel_arg),
+            lk[None, :, :] * exp_core  * i0(bessel_arg),
             axis=(1, 2),
         )
 

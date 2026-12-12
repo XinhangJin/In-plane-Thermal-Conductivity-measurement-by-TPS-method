@@ -1,0 +1,52 @@
+This repository contains the raw experimental datasets collected for article "Decoupling Thickness Effects in In-Plane Thermal Conductivity Measurements of Membrane Materials Using the Transient Plane Source Method". 
+
+These data are provided to ensure the transparency, reproducibility, and accessibility of the experimental results and to facilitate further research and independent validation of the proposed methodology.
+
+### This dataset contains 3 folds, as following:
+
+1. Representative Materials Experiments
+
+This subset contains independent measurements of 10 different representative materials under various experimental measurement parameters. These experiments were conducted to systematically investigate the effects of measurement conditions on the thermal conductivity results.
+
+2. Validation Experiments
+
+This subset contains validation experiments conducted on three non-standard materials: commercial copy paper, cellulose nanofiber (CNF) nanopaper, and CNF/h-BN composite nanopaper. These experiments were performed to evaluate the applicability of the proposed correction methodology to different membrane materials.
+
+3. Repeatability Experiments
+
+This subset contains five repeated measurements for each of six different samples under identical experimental measurement parameters. These experiments were conducted to evaluate the repeatability and reliability of the measurement results.
+
+
+### Folder Structure and File Description
+
+Each folder contains the following files:
+
+0. TPS_Slab_Fitting_code.py
+
+The Python script used to perform thermal conductivity fitting based on the conventional TPS slab model. This script can be executed using Python 3.14 to reproduce all the TPS fitting results.
+
+
+1. Experiment_parameters.xlsx
+
+This file contains the experimental parameters specified for each measurement.
+
+
+2. Fitting_results.xlsx
+
+This file contains the thermal conductivity fitting results obtained using the TPS slab model.
+
+
+3. Other .xlsx files — Raw Experimental Data
+
+All other Excel files contain the raw experimental data. The files are named according to the following convention:
+
+Material name + Sample thickness + TPS sensor radius
+
+Each file contains two worksheets:
+
+Parameter: Contains the measurement parameters for each experiment, including heating power, measurement duration, TPS sensor radius, sample thickness, and total temperature rise.
+
+T-t: Contains the corresponding time–temperature data recorded during each experiment.
+
+These files, together with the provided Python script, enable users to reproduce the TPS fitting procedure and independently verify the reported fitting results.
+
